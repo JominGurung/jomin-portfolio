@@ -1,0 +1,12 @@
+# Secrects: never commit these
+.env
+.env.*
+.dev.vars
+
+#Installed package and local tool file
+node_modules/
+.wragler/
+
+#Files made by the operating system
+.DS_Store
+Thumbs.db
